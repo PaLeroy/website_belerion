@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="180mm"
+   height="50mm"
+   viewBox="0 0 180 50"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   sodipodi:docname="white_no_background_rectangle.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.83376978"
+     inkscape:cx="340.6216"
+     inkscape:cy="94.15069"
+     inkscape:window-width="1920"
+     inkscape:window-height="1186"
+     inkscape:window-x="484"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="546.5517"
+       y="455.17242"
+       width="150"
+       height="132.75862"
+       id="rect3" />
+    <rect
+       x="42.197628"
+       y="320.70197"
+       width="560.73395"
+       height="98.640076"
+       id="rect2" />
+    <rect
+       x="225.75731"
+       y="453.62448"
+       width="341.80078"
+       height="196.21896"
+       id="rect1" />
+  </defs>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,6.014609,-58.087857)"
+       id="text2"
+       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:85.3333px;line-height:0;font-family:'Science Gothic';-inkscape-font-specification:'Science Gothic Light';text-align:start;letter-spacing:5px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);display:inline;fill:#ffffff;stroke-width:1.51181;stroke-dasharray:none"><tspan
+         x="42.197266"
+         y="343.89946"
+         id="tspan2"><tspan
+           style="font-weight:normal;-inkscape-font-specification:'Science Gothic'"
+           id="tspan1">BELERION</tspan></tspan></text>
+  </g>
+</svg>
