@@ -12,7 +12,7 @@
 en: &DEFAULT_EN
   header:
     title: BELERION
-    text: The Defence AI that empowers your operator
+    text: The Defence AI empowering your operators
     #button: Tell Me More
     #buttonlink: "#services"
 
@@ -22,26 +22,24 @@ en: &DEFAULT_EN
     section: services
     list:
       - title: "Unlock your sensors"
-        desc: " Improve your system eyes.
-<br>
-            Achieve precise detection, recognition and identification across a wide range of targets.
+        desc: " Achieve precise detection, recognition and identification across a wide range of targets.
 <br>
             Generate unlimited training data to keep your models sharp."
-        image: 
+        icon: assets/img/services/sensors.ico
       - title: "Super-human controller"
         desc: "Individual control beyond human reflexes.
 <br>
             Provide decision-aid to the operator.
 <br>
             Find the best course of actions."
-        image: 
+        icon: assets/img/services/weapon.ico
       - title: "Improve at system level"
         desc: "Bridge your sensors with data fusion.
 <br>
               Analyse the best strategy for mutiple effector: wargaming or battlefield management.
 <br>
               Planing infrastucture management."
-        image: 
+        icon: assets/img/services/C2.ico
 
   expertise:
     title: "Counter UAS"
@@ -54,6 +52,7 @@ en: &DEFAULT_EN
           Establish realistic operational scenarios to test performance.
           <br>
           Learn optimal control strategy."
+        icon: assets/img/services/aim_drone.ico
       - title: "Train the attacker"
         desc: "Simulate adversary drones to probe your system.
          <br>
@@ -62,6 +61,7 @@ en: &DEFAULT_EN
             Understand the limits of your effectors and refine your defence.
          <br>
             Explore how to position multiple effectors to detect and close gaps."
+        icon: assets/img/services/strategy.ico
 
   portfolio:
     title: "Our speciatly"
@@ -121,8 +121,8 @@ en: &DEFAULT_EN
   #       logo: assets/img/clients/creative-market.jpg
 
   team:
-    title: "Belerion is a ULiege Spin-off"
-    text: "We are backed by 25 years of experience in AI research."
+    title: "Team"
+    text: "We are backed by 25 years of experience in AI research"
     subtext: 
     section: team
     people:
@@ -130,18 +130,22 @@ en: &DEFAULT_EN
         role: "Co-Founder, CEO"
         image: assets/img/team/pascal_leroy.png
         social:
-          - url: https://twitter.com
+          - url: https://twitter.com/in/paleroy
             icon: fab fa-twitter
-          - url: https://linkedin.com
+          - url: https://linkedin.com/pasleroy
             icon: fab fa-linkedin-in
-      - name: "Dr Damien Ernst"
+          - url: https://paleroy.github.io/
+            icon: fas fa-globe
+      - name: "Prof Damien Ernst"
         role: "Co-Founder, CSO"
         image: assets/img/team/damien_ernst.jpg
         social:
-          - url: https://twitter.com
+          - url: https://twitter.com/in/DamienERNST1
             icon: fab fa-twitter
-          - url: https://linkedin.com
+          - url: https://linkedin.com/damienernst
             icon: fab fa-linkedin-in
+          - url: https://damien-ernst.be/
+            icon: fas fa-globe
       - name: "Arthur Louette"
         role: "Co-Founder"
         image: assets/img/team/arthur_louette.jpeg

@@ -14,7 +14,7 @@ en: &DEFAULT_EN
    - title: "Services"
      section: services
    - title: "CUAS"
-     section: about
+     section: expertise
    - title: "Team"
      section: team
    - title: "Contact"
