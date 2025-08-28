@@ -19,7 +19,7 @@
             <img src="{{ service.icon }}"  class="fa-stack-1x fa-inverse" alt="My Icon">
           </span>
           <h4 class="service-heading">{{ service.title | markdownify }}</h4>
-          {% if service.desc %}<div class="text-muted">{{ service.desc | markdownify }}</div>{% endif %}
+          {% if service.desc %}<div class="text-muted" style="text-align:center;">{{ service.desc | markdownify }}</div>{% endif %}
         </div>
 	  {% endfor %}
       </div>
@@ -47,7 +47,7 @@
             <img src="{{ service.icon }}"  class="fa-stack-1x fa-inverse" alt="My Icon">
         </span> 
         <h4 class="service-heading">{{ service.title | markdownify }}</h4>
-        {% if service.desc %}<div class="text-muted">{{ service.desc | markdownify }}</div>{% endif %}
+        {% if service.desc %}<div class="text-muted" style="text-align:center;">{{ service.desc | markdownify }}</div>{% endif %}
       </div>
   {% endfor %}
     </div>

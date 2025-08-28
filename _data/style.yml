@@ -1,11 +1,11 @@
 #Color Customization
-highlight: "#DFD6A7"
-white: "#FF0000"
+highlight: "#05694b"
+white: "white"
 black: "#000"
 
 #Image Customization
 header-image: "../img/dark_image.png"
-contact-image: "../img/contact.png"
+contact-image: "../img/dark_image.png"
 #Font Awesome icon for portfolio grid when an item is hovered over
 #portfolio-icon: fas fa-expand-arrows-alt fa-3x #default: fas fa-plus fa-3x
 

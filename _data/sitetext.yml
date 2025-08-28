@@ -12,7 +12,7 @@
 en: &DEFAULT_EN
   header:
     title: BELERION
-    text: The Defence AI empowering your operators
+    text: The AI Defence company empowering your operators
     #button: Tell Me More
     #buttonlink: "#services"
 
@@ -146,26 +146,26 @@ en: &DEFAULT_EN
             icon: fab fa-linkedin-in
           - url: https://damien-ernst.be/
             icon: fas fa-globe
-      - name: "Arthur Louette"
-        role: "Co-Founder"
-        image: assets/img/team/arthur_louette.jpeg
-        social:
-          - url: https://twitter.com
-            icon: fab fa-twitter
-          - url: https://linkedin.com
-            icon: fab fa-linkedin-in
-      - name: "Julien Hansen"
-        role: "Co-Founder"
-        image: assets/img/team/500x500.jpg
-        social:
-          - url: https://twitter.com
-            icon: fab fa-twitter
-          - url: https://linkedin.com
-            icon: fab fa-linkedin-in
+      # - name: "Arthur Louette"
+      #   role: "Co-Founder"
+      #   image: assets/img/team/arthur_louette.jpeg
+      #   social:
+      #     - url: https://twitter.com
+      #       icon: fab fa-twitter
+      #     - url: https://linkedin.com
+      #       icon: fab fa-linkedin-in
+      # - name: "Julien Hansen"
+      #   role: "Co-Founder"
+      #   image: assets/img/team/500x500.jpg
+      #   social:
+      #     - url: https://twitter.com
+      #       icon: fab fa-twitter
+      #     - url: https://linkedin.com
+      #       icon: fab fa-linkedin-in
 
   contact:
     title: "Contact Us"
-    text: "Lorem ipsum or call 123456789"
+    text: ""
     section: contact
     name: "Name*"
     name-validation: "Please enter your name."
