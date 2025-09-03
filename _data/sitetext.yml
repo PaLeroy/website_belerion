@@ -23,22 +23,21 @@ en: &DEFAULT_EN
     list:
       - title: "Unlock your sensors"
         desc: " Achieve precise detection, recognition and identification across a wide range of targets.
-<br>
-            Generate unlimited training data to keep your models sharp."
+"
         icon: assets/img/services/sensors.ico
       - title: "Super-human controller"
-        desc: "Individual control beyond human reflexes.
+        desc: "Individual control of effector beyond human reflexes.
 <br>
-            Provide decision-aid to the operator.
+            Super-intelligent decision support for the operator.
 <br>
-            Find the best course of actions."
+            Analyse the best group strategy: wargaming or battlefield management.
+"
         icon: assets/img/services/weapon.ico
-      - title: "Improve at system level"
-        desc: "Bridge your sensors with data fusion.
-<br>
-              Analyse the best strategy for mutiple effector: wargaming or battlefield management.
-<br>
-              Planing infrastucture management."
+      - title: "Prepare your battlefield
+"
+        desc: "Optimize logistic chains.
+        <br>
+        Planing infrastucture management."
         icon: assets/img/services/C2.ico
 
   expertise:
