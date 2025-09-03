@@ -46,20 +46,20 @@ en: &DEFAULT_EN
     section: expertise
     list:
       - title: "Train the defenser"
-        desc: "Simulate your effectors: interceptor drones or weapon stations.
+        desc: "Simulate your defense effectors: interceptor drones or weapon stations.
           <br>
           Establish realistic operational scenarios to test performance.
           <br>
-          Learn optimal control strategy."
+            Understand the limits of your effectors and refine your defence.
+            <br>
+           Deploy your super-human controller"
         icon: assets/img/services/aim_drone.ico
       - title: "Train the attacker"
         desc: "Simulate adversary drones to probe your system.
          <br>
-            Identify strategies that exploit your current weaknesses.
+        Identify strategies that exploit your opponent weaknesses. 
          <br>
-            Understand the limits of your effectors and refine your defence.
-         <br>
-            Explore how to position multiple effectors to detect and close gaps."
+        Explore how to position multiple effectors to detect and close gaps."
         icon: assets/img/services/strategy.ico
 
   portfolio:
@@ -120,7 +120,7 @@ en: &DEFAULT_EN
   #       logo: assets/img/clients/creative-market.jpg
 
   team:
-    title: "Team"
+    title: "Core Team"
     text: "We are backed by 25 years of experience in AI research"
     subtext: 
     section: team
@@ -129,9 +129,9 @@ en: &DEFAULT_EN
         role: "Co-Founder, CEO"
         image: assets/img/team/pascal_leroy.png
         social:
-          - url: https://twitter.com/in/paleroy
+          - url: https://twitter.com/paleroy
             icon: fab fa-twitter
-          - url: https://linkedin.com/pasleroy
+          - url: https://linkedin.com/in/pasleroy
             icon: fab fa-linkedin-in
           - url: https://paleroy.github.io/
             icon: fas fa-globe
@@ -139,9 +139,9 @@ en: &DEFAULT_EN
         role: "Co-Founder, CSO"
         image: assets/img/team/damien_ernst.jpg
         social:
-          - url: https://twitter.com/in/DamienERNST1
+          - url: https://twitter.com/DamienERNST1
             icon: fab fa-twitter
-          - url: https://linkedin.com/damienernst
+          - url: https://linkedin.com/in/damienernst
             icon: fab fa-linkedin-in
           - url: https://damien-ernst.be/
             icon: fas fa-globe
