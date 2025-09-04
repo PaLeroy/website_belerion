@@ -21,28 +21,28 @@ en: &DEFAULT_EN
     text: "Belerion delivers solutions across the full effector value chain, from sensing to control and battlefield operations."
     section: services
     list:
-      - title: "Unlock your sensors"
+      - title: "Upgrade your sensors"
         desc: "Achieve precise detection, recognition and identification across a wide range of targets.
 "
         icon: assets/img/services/sensors.ico
-      - title: "Super-human controller"
-        desc: "Effectors control beyond human reflexes.
+      - title: "Superhuman controller"
+        desc: "Effector control beyond human reflexes.
 <br>
             AI-powered decision support for the operator.
 <br>
             Real-time battlefield strategy.
 "
         icon: assets/img/services/weapon.ico
-      - title: "Prepare your battlefield
+      - title: "Prepare your operations
 "
         desc: "Optimize your logistic chains.
         <br>
-        Plan your maintenance, sales and procurements."
+        Plan your maintenance and procurement."
         icon: assets/img/services/C2.ico
 
   expertise:
-    title: "Counter UAS"
-    text: "Cutting edge technology based on multi-agent reinforcement learning with a broad range of applications" 
+    title: "Counter-UAS"
+    text: "Cutting edge AI technology with a broad range of applications" 
     # to find the best defense and attack strategies, discover your opponent
     # Be more sales and less engineer
     section: expertise
@@ -50,19 +50,21 @@ en: &DEFAULT_EN
       - title: ""
         desc: "Identify the best attack and defense strategies.
         <br>
-            Provide operator with target priotiry.
+            Provide operators with clear target priority.
         <br>
-            Establish realistic operational scenarios to test performance.
+            Establish realistic scenarios to assess operational performance.
         <br>
-            Understand the limits of your effectors and refine your defence.
+            Refine defense systems by understanding effector limits.
         <br>
-          Explore how to position multiple effectors to detect and close gaps.
+            Position optimally multiple effectors to secure coverage and close gaps.
+        <br>
+            Leverage multi-agent reinforcement learning to enable adaptive, intelligent responses.
            "
         icon: assets/img/services/aim_drone.ico
 
   team:
     title: "Core Team"
-    text: "We are backed by world class AI research engineers highly recognised by the scientific community."
+    text: "We are backed by world class AI research engineers highly recognized by the scientific community."
     subtext: 
     section: team
     people:
