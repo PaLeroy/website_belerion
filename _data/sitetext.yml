@@ -12,13 +12,13 @@
 en: &DEFAULT_EN
   header:
     title: BELERION
-    text: The AI Defense company empowering your operators
+    text: The AI Defense company empowering operators
     #button: Tell Me More
     #buttonlink: "#services"
 
   services:
     title: "Services"
-    text: "Belerion offers solutions across the full effector value chain, from sensing to control and operations."
+    text: "Belerion delivers solutions across the full effector value chain, from sensing to control and battlefield operations."
     section: services
     list:
       - title: "Unlock your sensors"
@@ -28,16 +28,16 @@ en: &DEFAULT_EN
       - title: "Super-human controller"
         desc: "Effectors control beyond human reflexes.
 <br>
-            Super-intelligent decision support for the operator.
+            AI-powered decision support for the operator.
 <br>
-            Synthesise the best wargaming strategy.
+            Real-time battlefield strategy.
 "
         icon: assets/img/services/weapon.ico
       - title: "Prepare your battlefield
 "
-        desc: "Optimize your logistic chains for battlefield successes.
+        desc: "Optimize your logistic chains.
         <br>
-        Plan your maintenance, sales and procurements for the best use of ressources."
+        Plan your maintenance, sales and procurements."
         icon: assets/img/services/C2.ico
 
   expertise:
@@ -48,18 +48,20 @@ en: &DEFAULT_EN
     section: expertise
     list:
       - title: "Defenser"
-        desc: "Control your defense interceptor drones or weapon stations.
+        desc: "Identify strategies that exploit your opponent weaknesses.
+        <br>
+            Provide 
         <br>
             Establish realistic operational scenarios to test performance.
         <br>
             Understand the limits of your effectors and refine your defence.
         <br>
-           Deploy your super-human controller"
+           "
         icon: assets/img/services/aim_drone.ico
       - title: "Attacker"
-        desc: "Simulate adversary drones to probe your system.
+        desc: "
         <br>
-          Identify strategies that exploit your opponent weaknesses. 
+           
         <br>
           Explore how to position multiple effectors to detect and close gaps."
         icon: assets/img/services/strategy.ico
