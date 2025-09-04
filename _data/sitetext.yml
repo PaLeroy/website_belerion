@@ -47,24 +47,18 @@ en: &DEFAULT_EN
     # Be more sales and less engineer
     section: expertise
     list:
-      - title: "Defenser"
-        desc: "Identify strategies that exploit your opponent weaknesses.
+      - title: ""
+        desc: "Identify the best attack and defense strategies.
         <br>
-            Provide 
+            Provide operator with target priotiry.
         <br>
             Establish realistic operational scenarios to test performance.
         <br>
             Understand the limits of your effectors and refine your defence.
         <br>
+          Explore how to position multiple effectors to detect and close gaps.
            "
         icon: assets/img/services/aim_drone.ico
-      - title: "Attacker"
-        desc: "
-        <br>
-           
-        <br>
-          Explore how to position multiple effectors to detect and close gaps."
-        icon: assets/img/services/strategy.ico
 
   team:
     title: "Core Team"
