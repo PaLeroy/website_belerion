@@ -26,7 +26,7 @@ fonts:
     for: "serif"
   - name: "Roboto Slab"
     for: "body"
-  - name: "Science Gothic"
+  - name: "MyLogoFont"
     for: "headingtitle"
   - name: "Montserrat"
     for: "headingtext"
