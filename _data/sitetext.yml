@@ -33,8 +33,7 @@ en: &DEFAULT_EN
             Real-time battlefield strategy.
 "
         icon: assets/img/services/weapon.ico
-      - title: "Prepare your operations
-"
+      - title: "Streamline your operations"
         desc: "Optimize your logistic chains.
         <br>
         Plan your maintenance and procurement."
@@ -42,7 +41,7 @@ en: &DEFAULT_EN
 
   expertise:
     title: "Counter-UAS"
-    text: "Cutting edge AI controller with a broad range of applications" 
+    text: "Next-generation AI control delivering speed, precision, and adaptability" 
     # to find the best defense and attack strategies, discover your opponent
     # Be more sales and less engineer
     section: expertise
@@ -64,7 +63,7 @@ en: &DEFAULT_EN
 
   team:
     title: "Core Team"
-    text: "We are backed by world class AI research engineers highly recognized by the scientific community."
+    text: "Founded by leading AI scientists and engineers shaping the future of defense technology."
     subtext: 
     section: team
     people:
