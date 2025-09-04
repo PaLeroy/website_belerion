@@ -18,48 +18,50 @@ en: &DEFAULT_EN
 
   services:
     title: "Services"
-    text: "Belerion offer services in the entire value chain of effectors"
+    text: "Belerion offer services along the entire value chain of effectors"
     section: services
     list:
       - title: "Unlock your sensors"
-        desc: " Achieve precise detection, recognition and identification across a wide range of targets.
+        desc: "Achieve precise detection, recognition and identification across a wide range of targets.
 "
         icon: assets/img/services/sensors.ico
       - title: "Super-human controller"
-        desc: "Individual control of effector beyond human reflexes.
+        desc: "Individual control of effectors beyond human reflexes.
 <br>
             Super-intelligent decision support for the operator.
 <br>
-            Analyse the best group strategy: wargaming or battlefield management.
+            Synthesise the best wargaming strategy.
 "
         icon: assets/img/services/weapon.ico
       - title: "Prepare your battlefield
 "
-        desc: "Optimize logistic chains.
+        desc: "Optimize your logistic chains for battlefield successes.
         <br>
-        Planing infrastucture management."
+        Plan your maintenance, sales and procurements for the best use of ressources."
         icon: assets/img/services/C2.ico
 
   expertise:
     title: "Counter UAS"
-    text: "Our specialty is multi-agent reinforcement learning for drone defense"
+    text: "Cutting edge technology based on multi-agent reinforcement learning with a broad range of applications" 
+    # to find the best defense and attack strategies, discover your opponent
+    # Be more sales and less engineer
     section: expertise
     list:
-      - title: "Train the defenser"
-        desc: "Simulate your defense effectors: interceptor drones or weapon stations.
-          <br>
-          Establish realistic operational scenarios to test performance.
-          <br>
+      - title: "Defenser"
+        desc: "Control your defense interceptor drones or weapon stations.
+        <br>
+            Establish realistic operational scenarios to test performance.
+        <br>
             Understand the limits of your effectors and refine your defence.
-            <br>
+        <br>
            Deploy your super-human controller"
         icon: assets/img/services/aim_drone.ico
-      - title: "Train the attacker"
+      - title: "Attacker"
         desc: "Simulate adversary drones to probe your system.
-         <br>
-        Identify strategies that exploit your opponent weaknesses. 
-         <br>
-        Explore how to position multiple effectors to detect and close gaps."
+        <br>
+          Identify strategies that exploit your opponent weaknesses. 
+        <br>
+          Explore how to position multiple effectors to detect and close gaps."
         icon: assets/img/services/strategy.ico
 
   portfolio:
@@ -121,7 +123,7 @@ en: &DEFAULT_EN
 
   team:
     title: "Core Team"
-    text: "We are backed by 25 years of experience in AI research"
+    text: "We are backed by world class AI research engineers highly recognised by the scientific community."
     subtext: 
     section: team
     people:
