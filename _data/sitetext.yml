@@ -18,7 +18,7 @@ en: &DEFAULT_EN
 
   services:
     title: "Services"
-    text: "Belerion delivers solutions across the full effector value chain, from sensing to control and battlefield operations."
+    text: "Belerion delivers solutions across the full effector value chain, from sensing to control and battlefield operations"
     section: services
     list:
       - title: "Upgrade your sensors"
@@ -42,7 +42,7 @@ en: &DEFAULT_EN
 
   expertise:
     title: "Counter-UAS"
-    text: "Cutting edge AI technology with a broad range of applications" 
+    text: "Cutting edge AI controller with a broad range of applications" 
     # to find the best defense and attack strategies, discover your opponent
     # Be more sales and less engineer
     section: expertise
