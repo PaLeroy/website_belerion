@@ -18,7 +18,7 @@ en: &DEFAULT_EN
 
   services:
     title: "Services"
-    text: "Belerion delivers solutions across the full effector value chain, from sensing to control and battlefield operations"
+    text: "Belerion delivers solutions across the entire effector value chain, from sensing to control and battlefield operations"
     section: services
     list:
       - title: "Upgrade your sensors"
