@@ -46,7 +46,7 @@ en: &DEFAULT_EN
     # Be more sales and less engineer
     section: expertise
     list:
-      - title: ""
+      - title: "aze"
         desc: "Identify the best attack and defense strategies.
         <br>
             Provide operators with clear target priority.
@@ -180,7 +180,7 @@ en: &DEFAULT_EN
   footer:
     legal: "Privacy Policy"
     social:
-      - url: https://linkedin.com
+      - url: https://linkedin.com/company/belerionai
         icon: "fab fa-linkedin-in"
       - url: https://twitter.com/BelerionAI
         icon: "fab fa-twitter"
