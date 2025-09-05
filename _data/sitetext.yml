@@ -46,7 +46,7 @@ en: &DEFAULT_EN
     # Be more sales and less engineer
     section: expertise
     list:
-      - title: "aze"
+      - title: ""
         desc: "Identify the best attack and defense strategies.
         <br>
             Provide operators with clear target priority.
