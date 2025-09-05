@@ -18,7 +18,7 @@ en: &DEFAULT_EN
 
   services:
     title: "Services"
-    text: "Belerion delivers solutions across the entire effector value chain, from sensing to control and battlefield operations"
+    text: "Belerion delivers solutions across the entire effector value chain, from sensing and control to battlefield operations"
     section: services
     list:
       - title: "Upgrade your sensors"
@@ -55,9 +55,9 @@ en: &DEFAULT_EN
         <br>
             Refine defense systems by understanding effector limits.
         <br>
-            Position optimally multiple effectors to secure coverage and close gaps.
+            Position optimally multiple effectors to close defense gaps and secure coverage.
         <br>
-            Leverage multi-agent reinforcement learning to enable adaptive, intelligent responses.
+            Enable adaptive and intelligent responses by leveraging multi-agent reinforcement learning.
            "
         icon: assets/img/services/aim_drone.ico
 
@@ -180,10 +180,11 @@ en: &DEFAULT_EN
   footer:
     legal: "Privacy Policy"
     social:
-      - url: https://twitter.com
-        icon: "fab fa-twitter"
       - url: https://linkedin.com
         icon: "fab fa-linkedin-in"
+      - url: https://twitter.com/BelerionAI
+        icon: "fab fa-twitter"
+      
 
 en-001: #English (World)
   <<: *DEFAULT_EN

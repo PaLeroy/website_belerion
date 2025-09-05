@@ -3,42 +3,38 @@
 <section class="page-section" id="{{ site.data.sitetext[site.locale].contact.section | default: "contact" }}">
   <div class="container text-center">
     <h2 class="section-heading text-uppercase">CONTACT US</h2>
-
-    <div class="social-icons my-4">
-      <a href="https://www.linkedin.com/yourprofile" target="_blank" class="mx-2">
-        <i class="fab fa-linkedin fa-3x"></i>
-      </a>
-      <a href="https://twitter.com/yourprofile" target="_blank" class="mx-2">
-        <i class="fab fa-twitter fa-3x"></i>
-      </a>
-    </div>
-
+    
     <div class="my-4">
       <a href="mailto:youremail@example.com" class="btn btn-primary btn-xl text-uppercase">
         Mail Us
       </a>
     </div>
+
+    <div class="social-icons my-4">
+      <a href="https://www.linkedin.com/yourprofile" target="_blank" class="mx-2">
+        <i class="fab fa-linkedin fa-3x"></i>
+      </a>
+    </div>
+
+    
   </div>
 </section>
 {% else %}
 <section class="page-section" id="{{ site.data.sitetext.contact.section | default: "contact" }}">
   <div class="container text-center">
     <h2 class="section-heading text-uppercase">CONTACT US</h2>
-
-    <div class="social-icons my-4">
-      <a href="https://www.linkedin.com/yourprofile" target="_blank" class="mx-2">
-        <i class="fab fa-linkedin fa-3x"></i>
-      </a>
-      <a href="https://twitter.com/yourprofile" target="_blank" class="mx-2">
-        <i class="fab fa-twitter fa-3x"></i>
-      </a>
-    </div>
-
     <div class="my-4">
       <a href="mailto:youremail@example.com" class="btn btn-primary btn-xl text-uppercase">
         Mail Us
       </a>
     </div>
+    <div class="social-icons my-4">
+      <a href="https://www.linkedin.com/yourprofile" target="_blank" class="mx-2">
+        <i class="fab fa-linkedin fa-3x"></i>
+      </a>
+    </div>
+
+
   </div>
 </section>
 {% endif %}
