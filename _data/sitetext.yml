@@ -60,7 +60,7 @@ en: &DEFAULT_EN
         <br>
             Enable adaptive and intelligent responses by leveraging multi-agent reinforcement learning.
            "
-        icon: assets/img/services/aim_drone.ico
+        icon: assets/img/services/cuas.ico
 
   team:
     title: "Core Team"
