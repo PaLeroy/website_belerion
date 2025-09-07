@@ -25,35 +25,36 @@ en: &DEFAULT_EN
         desc: "Achieve precise detection, recognition and identification across a wide range of targets.
 "
         icon: assets/img/services/sensors.ico
-      - title: "Superhuman controller"
+      - title: "Improve your control"
         desc: "Effector control beyond human reflexes.
 <br>
             AI-powered decision support for the operator.
 <br>
             Real-time battlefield strategy.
 "
-        icon: assets/img/services/weapon.ico
+        icon: assets/img/services/aim_drone.ico
       - title: "Streamline your operations"
         desc: "Optimize your logistic chains.
         <br>
         Plan your maintenance and procurement."
-        icon: assets/img/services/C2.ico
+        icon: assets/img/services/operation.ico
 
   expertise:
-    title: "Counter-UAS"
-    text: "Next-generation AI control delivering speed, precision, and adaptability" 
+    title: "Drone and anti-drone solutions"
+    text: "Next-generation AI offering fast, accurate and robust decisions" 
     # to find the best defense and attack strategies, discover your opponent
     # Be more sales and less engineer
     section: expertise
     list:
       - title: ""
-        desc: "Identify the best attack and defense strategies.
-        <br>
+        desc: "
             Provide operators with clear target priority.
         <br>
-            Establish realistic scenarios to assess operational performance.
+        Identify the best attack and defense strategies.
         <br>
             Refine defense systems by understanding effector limits.
+        <br>
+        Establish realistic scenarios to assess operational performance.
         <br>
             Position optimally multiple effectors to close defense gaps and secure coverage.
         <br>
@@ -67,7 +68,7 @@ en: &DEFAULT_EN
     subtext: 
     section: team
     people:
-      - name: "Dr Pascal Leroy"
+      - name: "Dr. Pascal Leroy"
         role: "Co-Founder, CEO"
         image: assets/img/team/pascal_leroy.png
         social:
@@ -77,7 +78,7 @@ en: &DEFAULT_EN
             icon: fab fa-linkedin-in
           - url: https://paleroy.github.io/
             icon: fas fa-globe
-      - name: "Prof Damien Ernst"
+      - name: "Prof. Damien Ernst"
         role: "Co-Founder, CSO"
         image: assets/img/team/damien_ernst.jpg
         social:
