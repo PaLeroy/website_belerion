@@ -17,7 +17,7 @@ en: &DEFAULT_EN
     #buttonlink: "#services"
 
   services:
-    title: "Services"
+    title: ""
     text: "Belerion delivers solutions across the entire effector value chain, from sensing and control to battlefield operations"
     section: services
     list:
