@@ -15,10 +15,10 @@
       <div class="row text-center">
 	  {% for service in site.data.sitetext[site.locale].expertise.list %}
         <div class="col-md-12">
-          <span class="fa-stack fa-4x">
-            <i class="fas fa-circle fa-stack-2x text-primary"></i>
-            <img src="{{ service.icon }}"  class="fa-stack-1x fa-inverse" alt="My Icon">
-          </span>
+          <!-- <span class="fa-stack fa-4x"> -->
+          <!-- <i class="fas fa-circle fa-stack-2x text-primary"></i> -->
+        <img src="{{ service.icon }}"  class="img-fluid w-50" alt="My Icon">
+        <!-- </span> -->
           {% if service.desc %}<div class="text-muted" style="margin-top:40px;">{{ service.desc | markdownify }}</div>{% endif %}
         </div>
 	  {% endfor %}
@@ -42,11 +42,11 @@
     <div class="row text-center">
   {% for service in site.data.sitetext.expertise.list %}
       <div class="col-md-12">
-        <span class="fa-stack fa-4x">
-          <i class="fas fa-circle fa-stack-2x text-primary"></i>
-          <img src="{{ service.icon }}"  class="fa-stack-1x fa-inverse" alt="My Icon">
-        </span>
-        
+        <!-- <span class="fa-stack fa-4x"> -->
+          <!-- <i class="fas fa-circle fa-stack-2x text-primary"></i> -->
+        <img src="{{ service.icon }}"  class="img-fluid w-50" alt="My Icon">
+        <!-- </span> -->
+        <div class="col-md-12">
         {% if service.desc %}<div class="text-muted" style="margin-top:40px;">{{ service.desc | markdownify }}</div>{% endif %}
       </div>
   {% endfor %}
