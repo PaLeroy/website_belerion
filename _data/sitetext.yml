@@ -24,7 +24,7 @@ en: &DEFAULT_EN
       - title: "Upgrade your sensors"
         desc: "Achieve precise detection, recognition and identification across a wide range of targets.
 "
-        icon: assets/img/services/sensors.ico
+        icon: assets/img/services/improve_sensors.png
       - title: "Improve your control"
         desc: "Effector control beyond human reflexes.
 <br>
@@ -32,12 +32,12 @@ en: &DEFAULT_EN
 <br>
             Real-time battlefield strategy.
 "
-        icon: assets/img/services/aim_drone.ico
+        icon: assets/img/services/improve_your_control_2.png
       - title: "Streamline your operations"
         desc: "Optimize your logistic chains.
         <br>
         Plan your maintenance and procurement."
-        icon: assets/img/services/operation.ico
+        icon: assets/img/services/streamline_operations.png
 
   expertise:
     title: "Drone and anti-drone solutions"
