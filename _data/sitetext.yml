@@ -22,7 +22,7 @@ en: &DEFAULT_EN
     section: services
     list:
       - title: "Upgrade your sensors"
-        desc: "Achieve precise detection, recognition and identification across a wide range of targets.
+        desc: "Achieve precise detection, recognition and identification across a wide range of targets with any combination of sensors.
 "
         icon: assets/img/services/improve_sensors.png
       - title: "Improve your control"
