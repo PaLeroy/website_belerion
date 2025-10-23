@@ -12,7 +12,7 @@
 en: &DEFAULT_EN
   header:
     title: BELERION
-    text: The AI Defense company empowering operators
+    text: The AI Defence company empowering operators
     #button: Tell Me More
     #buttonlink: "#services"
 
@@ -42,7 +42,7 @@ en: &DEFAULT_EN
   expertise:
     title: "Drone and anti-drone solutions"
     text: "Next-generation AI offering fast, accurate and robust decisions" 
-    # to find the best defense and attack strategies, discover your opponent
+    # to find the best defence and attack strategies, discover your opponent
     # Be more sales and less engineer
     section: expertise
     list:
@@ -50,13 +50,13 @@ en: &DEFAULT_EN
         desc: "
             Provide operators with clear target priority.
         <br>
-        Identify the best attack and defense strategies.
+        Identify the best attack and defence strategies.
         <br>
-            Refine defense systems by understanding effector limits.
+            Refine defence systems by understanding effector limits.
         <br>
         Establish realistic scenarios to assess operational performance.
         <br>
-            Position optimally multiple effectors to close defense gaps and secure coverage.
+            Position optimally multiple effectors to close defence gaps and secure coverage.
         <br>
             Enable adaptive and intelligent responses by leveraging multi-agent reinforcement learning.
            "
@@ -64,7 +64,7 @@ en: &DEFAULT_EN
 
   team:
     title: "Core Team"
-    text: "Founded by leading AI scientists and engineers shaping the future of defense technology."
+    text: "Founded by leading AI scientists and engineers shaping the future of defence technology."
     subtext: 
     section: team
     people:
