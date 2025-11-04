@@ -21,7 +21,12 @@
         {% for network in person.social %}
           <li class="list-inline-item">
             <a href="{{ network.url }}">
-              <i class="{{ network.icon }}"></i>
+              {% if network.icon contains 'x-twitter' or network.url contains 'x.com' %}
+                <img src="/assets/img/x_logo.svg" alt="X" style="width:2em;height:2em;vertical-align:-.65em;">
+              {% else %}
+                <i class="{{ network.icon }}"></i>
+              {% endif %}
+              
             </a>
           </li>
         {% endfor %}
@@ -64,7 +69,11 @@
           {% for network in person.social %}
             <li class="list-inline-item">
               <a href="{{ network.url }}">
-                <i class="{{ network.icon }}"></i>
+                {% if network.icon contains 'x-twitter' or network.url contains 'x.com' %}
+                  <img src="/assets/img/x_logo.svg" alt="X" style="width:2em;height:2em;vertical-align:-.65em;">
+                {% else %}
+                  <i class="{{ network.icon }}"></i>
+                {% endif %}
               </a>
             </li>
           {% endfor %}

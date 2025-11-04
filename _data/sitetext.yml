@@ -72,8 +72,8 @@ en: &DEFAULT_EN
         role: "Co-Founder, CEO"
         image: assets/img/team/pascal_leroy.png
         social:
-          - url: https://twitter.com/paleroy
-            icon: fab fa-twitter
+          - url: https://x.com/paleroy
+            icon: fab fa-x-twitter
           - url: https://linkedin.com/in/pasleroy
             icon: fab fa-linkedin-in
           - url: https://paleroy.github.io/
@@ -82,8 +82,8 @@ en: &DEFAULT_EN
         role: "Co-Founder, CSO"
         image: assets/img/team/damien_ernst.jpg
         social:
-          - url: https://twitter.com/DamienERNST1
-            icon: fab fa-twitter
+          - url: https://x.com/DamienERNST1
+            icon: fab fa-x-twitter
           - url: https://linkedin.com/in/damienernst
             icon: fab fa-linkedin-in
           - url: https://damien-ernst.be/
