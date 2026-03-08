@@ -353,9 +353,6 @@ export default function Home() {
               return (
                 <AnimatedSection key={step.title} delay={0.1 * (i + 1)}>
                   <div className="relative h-full p-6 border border-border-light bg-bg-light-card hover:border-accent/40 hover:shadow-lg transition-all duration-500 flex flex-col">
-                    <span className="font-mono text-[10px] text-accent tracking-[0.2em] mb-3 block">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
                     <div className="w-10 h-10 border border-accent/30 flex items-center justify-center text-accent mb-4">
                       <Icon size={18} strokeWidth={1.5} />
                     </div>
