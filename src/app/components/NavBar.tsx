@@ -62,7 +62,7 @@ export default function NavBar() {
                     }}
                 >
                     <Image
-                        src="/images/belerion-logo.svg"
+                        src="/images/belerion-logo.png"
                         alt="Belerion"
                         width={120}
                         height={34}
