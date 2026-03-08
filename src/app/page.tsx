@@ -165,7 +165,7 @@ export default function Home() {
           <AnimatedSection>
             <div className="mb-10">
               <Image
-                src="/images/belerion-logo.svg"
+                src="/images/belerion-logo.png"
                 alt="Belerion"
                 width={280}
                 height={80}
@@ -294,7 +294,7 @@ export default function Home() {
         <div className="section-divider" />
         <div className="section-container">
           <AnimatedSection>
-            <SectionHeader index="01" title="What We Build" />
+            <SectionHeader title="What We Build" />
           </AnimatedSection>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -342,7 +342,7 @@ export default function Home() {
         <div className="section-divider-light" />
         <div className="section-container">
           <AnimatedSection>
-            <SectionHeader index="02" title="How We Work" light />
+            <SectionHeader  title="How We Work" light />
           </AnimatedSection>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -376,7 +376,7 @@ export default function Home() {
         <div className="section-divider" />
         <div className="section-container">
           <AnimatedSection>
-            <SectionHeader index="03" title="Services" />
+            <SectionHeader title="Services" />
           </AnimatedSection>
 
           <AnimatedSection delay={0.1}>
@@ -414,7 +414,7 @@ export default function Home() {
         <div className="section-divider" />
         <div className="section-container">
           <AnimatedSection>
-            <SectionHeader index="03" title="Core Team" />
+            <SectionHeader title="Core Team" />
           </AnimatedSection>
 
           <AnimatedSection delay={0.1}>
@@ -470,7 +470,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-8 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/belerion-logo.svg"
+              src="/images/belerion-logo.png"
               alt="Belerion"
               width={100}
               height={28}
