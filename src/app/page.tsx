@@ -167,9 +167,9 @@ export default function Home() {
               <Image
                 src="/images/belerion-logo.png"
                 alt="Belerion"
-                width={280}
-                height={80}
-                className="h-14 md:h-20 w-auto mx-auto invert"
+                width={700}
+                height={200}
+                className="h-28 md:h-44 w-auto mx-auto invert"
                 priority
               />
             </div>
@@ -183,12 +183,12 @@ export default function Home() {
             </h1>
           </AnimatedSection>
 
-          <AnimatedSection delay={0.4}>
-            <p className="text-lg md:text-xl text-text-secondary max-w-xl mx-auto leading-relaxed mb-12">
-              AI control software for defence systems and unmanned platforms.
-              Better decisions, faster, under real-world uncertainty.
-            </p>
-          </AnimatedSection>
+          {/*<AnimatedSection delay={0.4}>*/}
+          {/*  <p className="text-lg md:text-xl text-text-secondary max-w-xl mx-auto leading-relaxed mb-12">*/}
+          {/*    AI control software for defence systems and unmanned platforms.*/}
+          {/*    Better decisions, faster, under real-world uncertainty.*/}
+          {/*  </p>*/}
+          {/*</AnimatedSection>*/}
 
           <AnimatedSection delay={0.6}>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
