@@ -17,7 +17,7 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "Belerion — Intelligent Control Systems",
+  title: "Belerion",
   description:
     "European AI company specialising in reinforcement learning for defence systems and industrial robotics. AI-driven control for complex, real-world applications.",
   keywords: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Belerion" }],
   openGraph: {
-    title: "Belerion — Intelligent Control Systems",
+    title: "Belerion",
     description:
       "AI-driven control for defence systems and industrial robotics.",
     type: "website",

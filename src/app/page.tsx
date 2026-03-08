@@ -15,6 +15,7 @@ import {
   FlaskConical,
   Cog,
   BarChart3,
+  LucideLinkedin,
 } from "lucide-react";
 import NavBar from "./components/NavBar";
 import AnimatedSection from "./components/AnimatedSection";
@@ -186,7 +187,7 @@ export default function Home() {
 
           <AnimatedSection delay={0.4}>
             <p className="text-lg md:text-xl text-text-secondary max-w-xl mx-auto leading-relaxed mb-12">
-              AI control software for defence systems and unmanned platforms.
+              {/*AI control software for defence systems and unmanned platforms.*/}
               Better decisions, faster, under real-world uncertainty.
             </p>
           </AnimatedSection>
@@ -439,28 +440,29 @@ export default function Home() {
         <div className="section-container">
           <div className="max-w-2xl mx-auto text-center">
             <AnimatedSection>
-              <p className="font-mono text-[10px] text-accent tracking-[0.2em] uppercase mb-4">
-                04
-              </p>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-text-dark mb-6">
                 Contact Us
               </h2>
             </AnimatedSection>
 
-            <AnimatedSection delay={0.15}>
-              <p className="text-text-dark-secondary mb-10">
-                Interested in working together? Tell us about your project.
-              </p>
-            </AnimatedSection>
-
             <AnimatedSection delay={0.3}>
-              <ObfuscatedMailLink
-                encoded="aW5mb0BiZWxlcmlvbi5haQ=="
-                showAddress
-                className="inline-flex items-center gap-2 px-10 py-4 bg-accent text-bg-dark font-medium tracking-wide hover:bg-accent-hover transition-all duration-200 text-lg"
-              >
-                <Mail size={18} />
-              </ObfuscatedMailLink>
+              <div className="flex flex-wrap gap-4 justify-center">
+                <ObfuscatedMailLink
+                  encoded="aW5mb0BiZWxlcmlvbi5haQ=="
+                  className="inline-flex items-center gap-2 px-10 py-4 bg-accent text-bg-dark font-medium tracking-wide hover:bg-accent-hover transition-all duration-200 text-lg"
+                >
+                  <Mail size={18} />
+                </ObfuscatedMailLink>
+
+                <a
+                  href="https://linkedin.com/company/belerion"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-10 py-4 bg-accent text-bg-dark font-medium tracking-wide hover:bg-accent-hover transition-all duration-200 text-lg"
+                >
+                  <LucideLinkedin size={18} />
+                </a>
+              </div>
             </AnimatedSection>
           </div>
         </div>
