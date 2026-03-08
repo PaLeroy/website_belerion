@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────
+   BELERION — VERSION C: LIÈGE INDUSTRIAL
+   Forged steel, foundry warmth, Meuse valley.
+   Rooted in Liège's 600-year legacy of
+   steelworks, arms manufacturing, and engineering.
+   ────────────────────────────────────────────── */
+
+@theme inline {
+  /* Deep industrial palette — anthracite & raw steel */
+  --color-bg-dark: #0E0F11;
+  --color-bg-dark-secondary: #16181C;
+  --color-bg-dark-card: #1C1E24;
+  --color-bg-dark-elevated: #25282F;
+
+  /* Warm industrial light section — weathered concrete */
+  --color-bg-light: #D8D2C8;
+  --color-bg-light-secondary: #CBC4B8;
+  --color-bg-light-card: #E8E3DA;
+
+  /* Text */
+  --color-text-primary: #E8E4DE;
+  --color-text-secondary: #8C8A84;
+  --color-text-tertiary: #5C5A55;
+  --color-text-dark: #1E1D1A;
+  --color-text-dark-secondary: #4A4840;
+
+  /* Accent — forge orange / heated steel */
+  --color-accent: #D4682A;
+  --color-accent-light: #E07D3E;
+  --color-accent-dim: #D4682A1A;
+  --color-accent-hover: #E88540;
+
+  /* Borders — raw iron */
+  --color-border-dark: #2E3038;
+  --color-border-light: #AEA89E;
+
+  /* Fonts */
+  --font-display: var(--font-barlow);
+  --font-sans: var(--font-barlow);
+  --font-mono: var(--font-fira-code);
+}
+
+/* ── Base ── */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-bg-dark);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-bg-dark);
+}
+
+/* ── Section Containers ── */
+
+.section-dark {
+  background: var(--color-bg-dark);
+  color: var(--color-text-primary);
+}
+
+.section-light {
+  background: var(--color-bg-light);
+  color: var(--color-text-dark);
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 7rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-container {
+    padding: 9rem 2.5rem;
+  }
+}
+
+/* ── Industrial Grain Texture — heavier, like brushed steel ── */
+
+.grain-overlay::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 998;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='5' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+/* ── Forge Glow Background ── */
+
+.gradient-mesh {
+  background:
+    radial-gradient(ellipse 70% 40% at 50% -5%, rgba(212, 104, 42, 0.10) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 30% at 20% 70%, rgba(212, 104, 42, 0.04) 0%, transparent 50%),
+    var(--color-bg-dark);
+}
+
+/* ── Divider Line — heavy industrial ── */
+
+.section-divider {
+  height: 2px;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      var(--color-border-dark) 15%,
+      var(--color-accent) 50%,
+      var(--color-border-dark) 85%,
+      transparent 100%);
+  opacity: 0.4;
+}
+
+.section-divider-light {
+  height: 2px;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      var(--color-border-light) 15%,
+      var(--color-accent) 50%,
+      var(--color-border-light) 85%,
+      transparent 100%);
+  opacity: 0.4;
+}
+
+/* ── Animations ── */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse-soft {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(212, 104, 42, 0.08) 50%,
+      transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* ── Reduced Motion ── */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-shimmer {
+    animation: none;
+  }
+}
