@@ -236,7 +236,7 @@ export default function Home() {
                 <span className="text-accent">
                   AI control software
                 </span>{" "}
-                for defence and autonomous systems.
+                for defence and civil autonomous systems.
               </p>
             </AnimatedSection>
 
@@ -380,8 +380,7 @@ export default function Home() {
 
           <AnimatedSection delay={0.1}>
             <p className="text-text-secondary max-w-2xl mb-12">
-              Beyond our products, we offer specialist engineering services
-              built on the same expertise and tools.
+              Beyond our products, we offer specialist engineering services for both defence and civil sectors.
             </p>
           </AnimatedSection>
 
