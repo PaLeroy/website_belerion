@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
+import ObfuscatedMailLink from "./ObfuscatedMailLink";
 
 const NAV_ITEMS = [
     { id: "about", label: "About" },
@@ -85,12 +86,12 @@ export default function NavBar() {
                             {item.label}
                         </button>
                     ))}
-                    <a
-                        href="mailto:contact@belerion.ai"
+                    <ObfuscatedMailLink
+                        encoded="aW5mb0BiZWxlcmlvbi5haQ=="
                         className="ml-4 px-5 py-2 bg-accent text-bg-dark text-sm font-medium tracking-wide hover:bg-accent-hover transition-colors duration-200"
                     >
                         Contact Us
-                    </a>
+                    </ObfuscatedMailLink>
                 </div>
 
                 {/* Mobile Toggle */}
@@ -119,12 +120,12 @@ export default function NavBar() {
                                 {item.label}
                             </button>
                         ))}
-                        <a
-                            href="mailto:contact@belerion.ai"
+                        <ObfuscatedMailLink
+                            encoded="Y29udGFjdEBiZWxlcmlvbi5haQ=="
                             className="mt-4 px-5 py-3 bg-accent text-bg-dark text-sm font-medium tracking-wide text-center hover:bg-accent-hover transition-colors duration-200"
                         >
                             Contact Us
-                        </a>
+                        </ObfuscatedMailLink>
                     </div>
                 </div>
             )}

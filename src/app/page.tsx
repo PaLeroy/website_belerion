@@ -20,6 +20,7 @@ import NavBar from "./components/NavBar";
 import AnimatedSection from "./components/AnimatedSection";
 import SectionHeader from "./components/SectionHeader";
 import TeamMember from "./components/TeamMember";
+import ObfuscatedMailLink from "./components/ObfuscatedMailLink";
 
 /* ═══════════════════════════════════════════════
    DATA
@@ -453,13 +454,13 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.3}>
-              <a
-                href="mailto:contact@belerion.ai"
+              <ObfuscatedMailLink
+                encoded="aW5mb0BiZWxlcmlvbi5haQ=="
+                showAddress
                 className="inline-flex items-center gap-2 px-10 py-4 bg-accent text-bg-dark font-medium tracking-wide hover:bg-accent-hover transition-all duration-200 text-lg"
               >
                 <Mail size={18} />
-                contact@belerion.ai
-              </a>
+              </ObfuscatedMailLink>
             </AnimatedSection>
           </div>
         </div>
