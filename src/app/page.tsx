@@ -119,7 +119,7 @@ const TEAM = [
     role: "Co-Founder",
     image: "/images/team/arthur_louette.png",
     socials: [
-      { type: "website" as const, url: "https://arthur-louette.netlify.app/" },
+      { type: "website" as const, url: "https://louettearthur.github.io/" },
       { type: "linkedin" as const, url: "https://www.linkedin.com/in/arthur-louette/" },
       { type: "x" as const, url: "https://x.com/arthurlouette" },
     ],
