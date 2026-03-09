@@ -40,12 +40,6 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://belerion.ai",
     siteName: "Belerion",
-    images: [
-      {
-        url: "https://belerion.ai/images/belerion-logo.png",
-        alt: "Belerion",
-      },
-    ],
   },
 };
 
