@@ -188,7 +188,7 @@ export default function Home() {
           <AnimatedSection delay={0.4}>
             <p className="text-lg md:text-xl text-text-secondary max-w-xl mx-auto leading-relaxed mb-12">
               {/*AI control software for defence systems and unmanned platforms.*/}
-              Better decisions, faster, under real-world uncertainty.
+              Better real-world decisions under uncertainty.
             </p>
           </AnimatedSection>
 
