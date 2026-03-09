@@ -39,6 +39,13 @@ export const metadata: Metadata = {
       "AI-driven control for defence systems and industrial robotics.",
     type: "website",
     url: "https://belerion.ai",
+    siteName: "Belerion",
+    images: [
+      {
+        url: "https://belerion.ai/images/belerion-logo.png",
+        alt: "Belerion",
+      },
+    ],
   },
 };
 
