@@ -97,7 +97,7 @@ const TEAM = [
   {
     name: "Dr. Pascal Leroy",
     role: "Co-Founder, CEO",
-    image: "/images/team/pascal_leroy.png",
+    image: "/images/team/pascal_leroy.webp",
     socials: [
       { type: "website" as const, url: "https://paleroy.github.io/" },
       { type: "linkedin" as const, url: "https://linkedin.com/in/pasleroy" },
@@ -476,8 +476,13 @@ export default function Home() {
               className="h-5 w-auto invert opacity-60"
             />
           </div>
-          <p className="text-xs text-text-tertiary">
-            © {new Date().getFullYear()} Belerion. All rights reserved.
+          <p className="text-xs text-text-tertiary text-center md:text-right">
+            © {new Date().getFullYear()} Belerion SRL · BCE 1027.501.796 ·{" "}
+            <ObfuscatedMailLink
+              encoded="aW5mb0BiZWxlcmlvbi5haQ=="
+              className="hover:text-text-secondary transition-colors duration-200"
+              showAddress
+            />
           </p>
         </div>
       </footer>

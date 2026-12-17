@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import ObfuscatedMailLink from "./ObfuscatedMailLink";
 
 const NAV_ITEMS = [
@@ -54,8 +55,8 @@ export default function NavBar() {
         >
             <div className="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-16 md:h-20">
                 {/* Logo */}
-                <a
-                    href="#"
+                <Link
+                    href="/"
                     className="flex items-center gap-3"
                     onClick={(e) => {
                         e.preventDefault();
@@ -70,7 +71,7 @@ export default function NavBar() {
                         className="h-6 md:h-7 w-auto invert"
                         priority
                     />
-                </a>
+                </Link>
 
                 {/* Desktop Nav */}
                 <div className="hidden lg:flex items-center gap-1">
@@ -121,7 +122,7 @@ export default function NavBar() {
                             </button>
                         ))}
                         <ObfuscatedMailLink
-                            encoded="Y29udGFjdEBiZWxlcmlvbi5haQ=="
+                            encoded="aW5mb0BiZWxlcmlvbi5haQ=="
                             className="mt-4 px-5 py-3 bg-accent text-bg-dark text-sm font-medium tracking-wide text-center hover:bg-accent-hover transition-colors duration-200"
                         >
                             Contact Us
