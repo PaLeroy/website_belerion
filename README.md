@@ -7,8 +7,8 @@ Corporate website for Belerion, built with [Next.js](https://nextjs.org) and dep
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/PaLeroy/belerion_website.git
-   cd belerion_website
+   git clone https://github.com/PaLeroy/website_belerion.git
+   cd website_belerion
    ```
 
 2. **Install dependencies**
